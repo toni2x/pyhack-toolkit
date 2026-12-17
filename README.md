@@ -105,7 +105,7 @@ sudo apt install -y nmap nikto
 From inside the project folder:
 
 ```bash
-python3 pyhack-toolkit.py
+python3 toolkit.py
 ```
 
 No `sudo` is needed. Choose an option by typing its number and pressing Enter.
