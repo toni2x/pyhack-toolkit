@@ -1,0 +1,4 @@
+# No external Python packages are needed.
+# This toolkit only uses Python's built-in standard library:
+#   subprocess, ipaddress, os, hashlib
+# The external programs (Nmap and Nikto) are installed with apt - see README.md.

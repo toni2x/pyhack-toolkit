@@ -1,0 +1,2 @@
+This is a test file for Tool 4 (File Hash Checker).
+If you change even one letter in this file, its SHA-256 hash will change.
